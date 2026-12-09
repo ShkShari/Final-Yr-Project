@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Data (large / re-downloadable) — keep the manifest and source registry
+data/raw/*
+data/processed/*
+data/final/*
+!data/raw/**/.gitkeep
+!data/processed/**/.gitkeep
+!data/final/**/.gitkeep
+data/download_manifest.csv
+data/data_sources.json
+
+# Results / logs / models (reproducible by re-running the pipeline)
+outputs/**/*
+!outputs/**/.gitkeep
+logs/*
+models/*
+notebooks/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/

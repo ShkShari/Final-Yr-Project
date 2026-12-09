@@ -1,0 +1,11 @@
+# Geospatial / raster dependencies — install ONLY when you reach the
+# spatial phases (DEM, HAND, boundary clipping, maps):
+#     pip install -r requirements-geo.txt
+# These are heavier packages; if installation fails on your machine,
+# install QGIS separately and do the clipping there, then re-run the pipeline.
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.6
+rasterio>=1.3
+xarray>=2024.1
+rioxarray>=0.15

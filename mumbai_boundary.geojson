@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greater Mumbai (approximate)",
+        "note": "Generated from project config MUMBAI_BBOX [72.75, 18.85, 73.05, 19.35]. Replace with an official BMC/OSM ward boundary if available."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [72.75, 18.85],
+            [73.05, 18.85],
+            [73.05, 19.35],
+            [72.75, 19.35],
+            [72.75, 18.85]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Core dependencies (install with:  pip install -r requirements.txt)
+# Tested with Python 3.10 on Windows 10/11.
+requests>=2.31,<3          # HTTP downloads with retries
+pandas>=2.0,<3             # tables, CSV/JSON handling, manifest
+numpy>=1.26,<3             # numeric arrays
+matplotlib>=3.8            # charts
+seaborn>=0.13              # statistical plots
+scikit-learn>=1.4          # baseline ML models + metrics (later phases)
+python-dotenv>=1.0         # optional .env support (config.py also has a fallback parser)
+tqdm>=4.66                 # progress bars for satellite downloads (download_mumbai_sentinel.py)
