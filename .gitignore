@@ -1,5 +1,6 @@
 # Secrets
 .env
+.env.txt
 
 # Data (large / re-downloadable) — keep the manifest and source registry
 data/raw/*
