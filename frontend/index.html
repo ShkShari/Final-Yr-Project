@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Flood Intelligence — Mumbai</title>
+    <meta name="description" content="Machine learning for urban flood and waterlogging prediction in Mumbai. Mumbai-only data, software only." />
+    <script>
+      /* Set the saved theme before first paint so the page never flashes. */
+      (function () {
+        try {
+          var t = localStorage.getItem('tg-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      html { background: #0E0D0B; }
+      html[data-theme="light"] { background: #F4EEE2; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
